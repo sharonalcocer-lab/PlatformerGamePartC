@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steel Run</title>
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <div id="phaser-game"></div>
+    <span id="description"></span>
+
+    <!-- Phaser engine (must load first) -->
+    <script src="./lib/phaser.js"></script>
+
+    <!-- Helper classes (must load before the scenes that use them) -->
+    <script src="./src/Player.js"></script>
+    <script src="./src/ParticleEffects.js"></script>
+
+    <!-- Scenes (Load → Title → Platformer → End) -->
+    <script src="./src/Scenes/Load.js"></script>
+    <script src="./src/Scenes/TitleScene.js"></script>
+    <script src="./src/Scenes/Platformer.js"></script>
+    <script src="./src/Scenes/EndScene.js"></script>
+
+    <!-- Game config — must be last (references scene classes above) -->
+    <script src="./src/main.js"></script>
+</body>
+</html>

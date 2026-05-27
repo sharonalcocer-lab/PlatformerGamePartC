@@ -1,0 +1,80 @@
+{
+    "activeFile": "platformer-level-1.tmj",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/Users/sharon/Downloads/CMPM 120/ParticlePractice/assets/platformer-level-1.tmx": {
+            "scale": 0.9,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 431.66666666666674,
+                "y": 224.4444444444444
+            }
+        },
+        "/Users/sharon/Downloads/CMPM 120/ParticlePractice/assets/platformer-level-1.tmx#kenny_tilemap_packed": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/Users/sharon/Downloads/CMPM 120/PlatformImprovement/assets/platformer-level-1.tmx": {
+            "scale": 0.83,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 643.9759036144578,
+                "y": 277.1084337349398
+            }
+        },
+        "/Users/sharon/Downloads/CMPM 120/PlatformImprovement/assets/platformer-level-1.tmx#kenny_tilemap_packed": {
+            "scaleInDock": 1
+        },
+        "kenny_tilemap_packed_1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "platformer-level-1.tmj": {
+            "scale": 1.2665,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1623.3714962495067,
+                "y": 231.74101855507303
+            }
+        },
+        "platformer-level-1.tmj#kenny_tilemap_packed": {
+            "scaleInDock": 1
+        },
+        "platformer-level-1.tmj#kenny_tilemap_packed_1": {
+            "scaleInDock": 1
+        }
+    },
+    "frame.defaultDuration": 200,
+    "last.exportedFilePath": "/Users/sharon/Downloads/CMPM 120/StarterPlatformer copy/assets",
+    "last.imagePath": "/Users/sharon/Downloads/CMPM 120/StarterPlatformer copy/assets",
+    "map.height": 25,
+    "map.lastUsedExportFilter": "JSON map files (*.tmj *.json)",
+    "map.lastUsedFormat": "json",
+    "map.tileHeight": 18,
+    "map.tileWidth": 18,
+    "map.width": 45,
+    "openFiles": [
+        "platformer-level-1.tmj"
+    ],
+    "project": "Starter Platformer.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "platformer-level-1.tmj",
+        "kenny_tilemap_packed_1.tsx",
+        "/Users/sharon/Downloads/CMPM 120/PlatformImprovement/assets/platformer-level-1.tmx",
+        "/Users/sharon/Downloads/CMPM 120/ParticlePractice/assets/platformer-level-1.tmx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 18,
+        "width": 18
+    }
+}
